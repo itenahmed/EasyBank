@@ -1,4 +1,4 @@
-package com.eazybytes.cards.audit;
+package com.easybytes.cards.Audit;
 
 import org.springframework.data.domain.AuditorAware;
 import org.springframework.stereotype.Component;
@@ -17,8 +17,5 @@ public class AuditAwareImpl implements AuditorAware<String> {
     public Optional<String> getCurrentAuditor() {
         return Optional.of("CARDS_MS");
     }
-
-
-
 
 }
