@@ -106,6 +106,17 @@
 							<artifactId>lombok</artifactId>
 						</exclude>
 					</excludes>
+					<image>
+    <name>itenahmed/${project.artifactId}:s4</name>
+    <builder>paketobuildpacks/builder-jammy-buildpackless-tiny</builder>
+    <buildpacks>
+        <buildpack>paketobuildpacks/java</buildpack>
+    </buildpacks>
+    <!-- NEW: force Java 21 in the image -->
+    <env>
+        <BP_JVM_VERSION>21</BP_JVM_VERSION>
+    </env>
+</image>
 				</configuration>
 			</plugin>
 		</plugins>
