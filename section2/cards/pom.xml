@@ -108,6 +108,26 @@
 					</excludes>
 				</configuration>
 			</plugin>
+			<plugin>
+    <groupId>com.google.cloud.tools</groupId>
+    <artifactId>jib-maven-plugin</artifactId>
+    <version>3.5.1</version>
+    <configuration>
+        <!-- Base image settings -->
+        <from>
+            <platforms>
+                <platform>
+                    <architecture>arm64</architecture>
+                    <os>linux</os>
+                </platform>
+            </platforms>
+        </from>
+        <!-- Name of the image to create -->
+        <to>
+            <image>itenahmed/${project.artifactId}:s4</image>
+        </to>
+    </configuration>
+</plugin>
 		</plugins>
 	</build>
 
