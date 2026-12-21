@@ -107,7 +107,7 @@
 						</exclude>
 					</excludes>
 					<image>
-    <name>itenahmed/${project.artifactId}:s4</name>
+    <name>itenahmed356/${project.artifactId}:s4</name>
     <builder>paketobuildpacks/builder-jammy-buildpackless-tiny</builder>
     <buildpacks>
         <buildpack>paketobuildpacks/java</buildpack>
